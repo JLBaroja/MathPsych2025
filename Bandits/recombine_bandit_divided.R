@@ -1,0 +1,5 @@
+rm(list=ls())
+source('../recombine_functions.R')
+load('bayes_bandit_divided.RData')
+batches$recombination$cmc <- recombine_full_space(batches)
+save(batches,file='bayes_bandit_divided.RData')

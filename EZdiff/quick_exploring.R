@@ -1,0 +1,5 @@
+source('data_formatting.R')
+source('infer_ezddm_full.R')
+source('infer_ezddm_divided.R')
+source('recombine_ezddm_divided.R')
+source('plots_ezddm_full.R')
